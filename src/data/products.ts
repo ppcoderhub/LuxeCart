@@ -1,0 +1,12 @@
+import type { Product } from "../types";
+
+export const products: Product[] = [
+  { id: 1, name: "Arc Ceramic Vase", category: "Home", price: 1890, oldPrice: 2290, rating: 4.9, tag: "Bestseller", description: "A sculptural ceramic vase with a soft matte finish. Made to bring a quiet, considered detail to shelves and tables.", image: "https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=900&q=80" },
+  { id: 2, name: "Studio Headphones", category: "Tech", price: 6490, rating: 4.8, tag: "New", description: "Comfort-first wireless headphones with rich sound, a clean silhouette and all-day listening comfort.", image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=80" },
+  { id: 3, name: "Everyday Tote", category: "Lifestyle", price: 1490, rating: 4.7, description: "A versatile carry-all with a structured shape and room for the things you use every day.", image: "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=900&q=80" },
+  { id: 4, name: "Linen Table Lamp", category: "Home", price: 3890, oldPrice: 4490, rating: 4.9, description: "Warm ambient lighting meets natural texture in a timeless lamp designed for slow evenings.", image: "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=80" },
+  { id: 5, name: "Minimal Watch", category: "Lifestyle", price: 5290, rating: 4.6, tag: "Popular", description: "A refined everyday watch with a minimal dial and comfortable strap. Understated by design.", image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80" },
+  { id: 6, name: "Portable Speaker", category: "Tech", price: 3290, rating: 4.8, description: "Small in size, generous in sound. A portable speaker for your desk, kitchen or weekend away.", image: "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=900&q=80" },
+  { id: 7, name: "Soft Knit Throw", category: "Home", price: 2790, rating: 4.7, description: "A soft, textured throw for cosy corners, relaxed mornings and thoughtful gifting.", image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80" },
+  { id: 8, name: "Instant Camera", category: "Tech", price: 7990, oldPrice: 8990, rating: 4.9, tag: "Limited", description: "Capture little moments and turn them into keepsakes with this playful instant camera.", image: "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=80" }
+];
